@@ -30,20 +30,20 @@ int main() {
 //     cout<<"Even value sum = "<<even_value_sum<<endl;
 
 // E. Pair Sum  I  
-
-    int array[]={7,12,5,18};
-    for ( int a = 1; a<size(array); a++ ){
-        int i = 0; 
-        cout<<array[i]<<" + "<<array[a]<<" = "<<array[i]+array[a]<<endl;
+ for (int a = 0; a<size(arr); a++){
+        for(int b = a+1; b<size(arr); b++){
+            cout<<arr[a]<<" + "<<arr[b]<<" = "<<arr[a]+arr[b]<<endl;
+        }
     }
-    for (int a = 2; a<size(array); a++ ){
-        int i = 1;
-        cout<<array[i]<<" + "<<array[a]<<" = "<<array[i]+array[a]<<endl;
-    }
-    for (int a = 3; a<size(array); a++ ){
-        int i = 2;
-        cout<<array[i]<<" + "<<array[a]<<" = "<<array[i]+array[a]<<endl;
+// F. THREE CONSECTIVE ELEMENTS SUM 
+     for (int a = 0; a<size(arr); a++){
+          for (int b = a+1; b<size(arr); b++){
+             for (int c = b+1; c<size(arr); c++){
+                   cout<<arr[a]<<" + "<<arr[b]<<" + "<<arr[c]<<" = "<<arr[a]+arr[b]+arr[c]<<endl;
+                   a++;
+                   b++;
+            }
+        }
     }
     return 0;
 }
-// : 7 12 5 18 9 4 11 20 3 14 
